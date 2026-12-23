@@ -1,0 +1,15 @@
+# Huge dependencies & build artifacts (do not push to GitHub)
+.venv/
+third_party/
+*.o
+*.so
+*.a
+
+# Python & temp files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+results/raw/.tmp_sweep/
+*.log
+.DS_Store

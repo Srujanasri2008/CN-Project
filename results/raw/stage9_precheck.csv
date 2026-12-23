@@ -1,0 +1,4 @@
+method,uavs,speed_mps,scenario,seed,tx_packets,rx_packets,pdr,avg_delay_ms,throughput_kbps,packet_loss_rate,control_packets,control_bytes,jains_fairness,recovery_time_ms,deadline_success_rate
+dqn,10,5,A,1,99039,63188,0.63801,211.33029,2078.98785,0.36199,19978,3146260,0.29120,1391.17475,0.55503
+mappo_mlp,10,5,A,1,99039,69830,0.70508,183.15328,2347.62311,0.29492,22230,3438324,0.29476,418.88550,0.62118
+sgmarl,20,5,B,1,3446,1045,0.30325,102.05813,27.86453,0.69675,43217,6418178,0.04759,5635.26032,0.29948

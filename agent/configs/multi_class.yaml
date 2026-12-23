@@ -1,0 +1,37 @@
+scenario: "A"
+n_uavs: 10
+speed: 10.0
+trace_dir: "traces"
+scenario_config: "scenario/scenario.yaml"
+
+training:
+  episodes: 200
+  episode_duration_s: 60.0
+  dt: 0.01
+  rollout_steps: 2048
+  epochs: 6
+  batch_size: 256
+  lr: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  min_link_lifetime_s: 0.5
+  log_dir: "runs/multi_class"
+  checkpoint_path: "agent/checkpoints/sgmarl_multi.pt"
+  torchscript_path: "agent/checkpoints/sgmarl_multi_actor.pt"
+
+model:
+  node_feat_dim: 16
+  edge_feat_dim: 5
+  hidden_dim: 64
+  heads: 4
+  dropout: 0.1
+
+reward_weights:
+  # 0=emergency/disease alert (delay-critical), 1=voice/sensor, 2=video, 3=bulk
+  class_0: {delay: 0.55, link: 0.20, queue: 0.10, progress: 0.15}
+  class_1: {delay: 0.30, link: 0.40, queue: 0.15, progress: 0.15}
+  class_2: {delay: 0.35, link: 0.25, queue: 0.20, progress: 0.20}
+  class_3: {delay: 0.10, link: 0.30, queue: 0.35, progress: 0.25}

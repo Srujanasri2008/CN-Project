@@ -1,0 +1,49 @@
+simulation:
+  duration_s: 300.0
+  warmup_s: 30.0
+  trace_interval_s: 0.1
+  default_seeds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+area:
+  base_width_m: 1500.0
+  base_height_m: 1500.0
+  base_uav_count: 10
+  min_altitude_m: 50.0
+  max_altitude_m: 150.0
+nodes:
+  dev_uavs: 10
+  uav_scales: [10, 20, 30, 50]
+  gateways: 2
+  terrestrial_routers: 3
+  sdn_controllers: 1
+mobility:
+  model: "GaussMarkov3D"
+  time_step_s: 0.5
+  alpha: 0.85
+  default_speed_mps: 10.0
+  speed_sweeps_mps: [5.0, 10.0, 20.0, 30.0]
+wireless:
+  standard: "802.11n_5GHz"
+  mac_type: "AdhocWifiMac"
+  propagation_loss:
+    log_distance_exponent: 2.2
+    reference_distance_m: 1.0
+    reference_loss_db: 46.6777
+    nakagami_m0: 1.5
+    nakagami_m1: 1.0
+    nakagami_m2: 0.75
+  tx_power_dbm: 25.0
+  target_range_m: 275.0
+  data_rate_mbps: 26.0
+wired:
+  data_rate: "100Mbps"
+  delay: "2ms"
+traffic:
+  A:
+    emergency_alert: {packet_size_bytes: 256, interval_s: 2.0, deadline_ms: 100.0, tos: 0xB8, flows: 2}
+    voice: {packet_size_bytes: 160, interval_s: 0.02, deadline_ms: 150.0, tos: 0x88, flows: 2}
+    video: {packet_size_bytes: 1200, rate_kbps: 1000.0, deadline_ms: 250.0, tos: 0x68, flows: 1}
+    background_bulk: {packet_size_bytes: 1400, rate_kbps: 2000.0, deadline_ms: 2000.0, tos: 0x00, flows: 1}
+  B:
+    soil_temp_sensor: {packet_size_bytes: 64, interval_s: 10.0, deadline_ms: 1000.0, tos: 0x28}
+    crop_image: {packet_size_bytes: 1400, total_bytes_per_burst: 500000, burst_interval_s: 60.0, deadline_ms: 5000.0, tos: 0x00, flows: 2}
+    disease_alert: {packet_size_bytes: 256, mean_interval_s: 5.0, deadline_ms: 200.0, tos: 0xB8, flows: 2}

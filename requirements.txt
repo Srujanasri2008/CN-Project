@@ -1,0 +1,10 @@
+torch>=2.5.0
+torch-geometric>=2.6.0
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+pyyaml>=6.0.1
+tensorboard>=2.17.0
+pytest>=8.2.0
+gymnasium>=0.29.1

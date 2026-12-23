@@ -1,0 +1,2 @@
+method,uavs,speed_mps,scenario,seed,tx_packets,rx_packets,pdr,avg_delay_ms,throughput_kbps,packet_loss_rate,control_packets,control_bytes,jains_fairness,recovery_time_ms,deadline_success_rate
+aodv,10,5,A,1,102985,43941,0.42667,136.00475,1415.49049,0.57333,17296,1447956,0.31374,0.0,0.0

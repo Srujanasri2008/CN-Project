@@ -1,0 +1,4 @@
+method,uavs,speed_mps,scenario,seed,tx_packets,rx_packets,pdr,avg_delay_ms,throughput_kbps,packet_loss_rate,control_packets,control_bytes,jains_fairness,recovery_time_ms,deadline_success_rate
+sgmarl,10,5,A,1,99002,70644,0.71356,177.12471,2340.46317,0.28644,24350,4011660,0.31709,1282.05769,0.62884
+sgmarl,10,30,A,1,97436,47443,0.48691,166.99996,1371.59360,0.51309,24089,4007866,0.34805,361.14387,0.43039
+sgmarl,10,5,B,1,2868,1757,0.61262,206.06729,63.20344,0.38738,24503,4113046,0.09175,3708.43931,0.60530

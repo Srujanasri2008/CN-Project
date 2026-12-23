@@ -1,0 +1,3 @@
+method,uavs,speed_mps,scenario,seed,tx_packets,rx_packets,pdr,avg_delay_ms,throughput_kbps,packet_loss_rate,control_packets,control_bytes,jains_fairness,recovery_time_ms,deadline_success_rate
+qlearning,10,5,A,1,99065,53720,0.54227,165.72053,1625.36960,0.45773,5073,537738,0.36554,0.00000,0.46668
+qlearning,10,30,A,1,97942,50542,0.51604,163.48011,1516.04172,0.48396,5202,551412,0.31572,0.00000,0.46912
